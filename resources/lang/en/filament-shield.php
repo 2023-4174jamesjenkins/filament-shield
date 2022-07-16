@@ -99,14 +99,14 @@ return [
     'loaded_default_settings' => 'Loaded Shield\'s default settings.',
 
     /**
-     * Resource Permissions
+     * Resource Permissions' Labels
      */
-    'resource.permissions.labels' => [
+    'resource_permission_prefixes_labels' => [
         'view' => 'View',
         'view_any' => 'View Any',
         'create' => 'Create',
         'update' => 'Update',
         'delete' => 'Delete',
-        'delete_any' => 'delete_any',
+        'delete_any' => 'Delete Any',
     ]
 ];
